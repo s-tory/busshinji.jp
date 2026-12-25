@@ -25,7 +25,7 @@ With two lithium-ion cells as its belly, the arm was teleoperated by a person fo
 
 ### 2026-12-18 [A loud sound stops it for a moment](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_EN.md#the-startle-reflex-a-clap-freezes-the-arm-for-a-moment)
 
-We added a startle reflex: clap, and the arm freezes.
+We added a startle reflex (the brainstem): clap, and the arm freezes.
 
 ### 2026-12-08 [A second AI carried a potato chip too](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_EN.md#smoothing-jumps-in-the-target-superposition)
 

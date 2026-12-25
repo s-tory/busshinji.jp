@@ -25,7 +25,7 @@ AIロボの視神経＋大脳新皮質（≒VLA）「以外ぜんぶ」の神経
 
 ### 2026-12-18 [大きな音に、一瞬止まる](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS.md#驚愕反射拍手で腕が一瞬止まる)
 
-拍手するとアームが止まる、驚愕反射を入れました。
+拍手するとアームが止まる、驚愕反射（脳幹）を入れました。
 
 ### 2026-12-08 [二つ目の AI でも、ポテチを運んだ](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS.md#目標の飛びをならす重ね合わせ)
 

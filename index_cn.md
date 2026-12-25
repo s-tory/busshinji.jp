@@ -25,7 +25,7 @@
 
 ### 2026-12-18 [听到巨响，会停一下](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_CN.md#惊吓反射一拍手手臂停一下)
 
-加入了惊吓反射：一拍手，机械臂就会停住。
+加入了惊吓反射（脑干）：一拍手，机械臂就会停住。
 
 ### 2026-12-08 [第二个 AI 也搬起了薯片](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_CN.md#抹平目标的跳变叠加)
 
