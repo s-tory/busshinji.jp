@@ -7,7 +7,7 @@
 
 AIロボの視神経＋大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要十分なハードウェアを開発しています。　VLA などの AI は改造せずに上に載せ、その下の反射や小脳を、生き物をお手本に作っています。　3D プリントのアームとノート PC 1 台で動きます。
 
-コードも設計も、失敗も公開しています。　言い出しっぺはs-tory、開発しているのは主に [s-tory](https://github.com/s-tory) とクロ（Claude）とジェム（Gemini）です。　マネタイズは未定です笑
+コードも設計も、失敗も公開しています。　言い出しっぺは [s-tory](https://github.com/s-tory)、開発しているのは主に s-tory とクロ（Claude）とジェム（Gemini）です。　マネタイズは未定です笑
 
 - [コードと作り方（s-tory/monogokoro）](https://github.com/s-tory/monogokoro)
 - [何を作り、何を測ったか](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS.md)
