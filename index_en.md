@@ -37,7 +37,7 @@ ACT, trained on 48 human demonstrations, placed the chip on the plate in about 3
 
 ### 2026-09-24 It began to follow a human hand
 
-Move the arm in your hand, and the other arm moves the same way. This made it possible to record demonstrations.
+Move the arm in your hand, and the other arm moves the same way. This made it possible to record demonstrations. With the spinal reflex and the cerebellum at work, of course.
 
 ### 2026-08-27 [We added a cerebellum](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_EN.md#cerebellum-anticipation-learned-online-on-the-igpu)
 
