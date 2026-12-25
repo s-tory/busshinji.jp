@@ -29,11 +29,11 @@ We added a startle reflex: clap, and the arm freezes.
 
 ### 2026-12-08 [A second AI carried a potato chip too](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_EN.md#smoothing-jumps-in-the-target-superposition)
 
-SmolVLA succeeded in 4 of 11 tries.
+The second AI, SmolVLA, succeeded in 4 of 11 tries.
 
 ### 2026-09-28 [A trained AI carried a potato chip for the first time](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
-ACT, trained on 48 human demonstrations, placed the chip on the plate in about 30 seconds. On the same day, it crushed another one in its grip.
+The AI, ACT, trained on 48 human demonstrations, placed the chip on the plate in about 30 seconds. On the same day, it crushed another one in its grip.
 
 ### 2026-09-24 It began to follow a human hand
 

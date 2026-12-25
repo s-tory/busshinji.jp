@@ -29,11 +29,11 @@
 
 ### 2026-12-08 [第二个 AI 也搬起了薯片](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_CN.md#抹平目标的跳变叠加)
 
-用 SmolVLA 试了 11 次，成功 4 次。
+用第二个 AI（SmolVLA）试了 11 次，成功 4 次。
 
 ### 2026-09-28 [训练好的 AI 第一次搬起了薯片](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
-用 48 次人类演示训练出的 ACT，大约 30 秒就把薯片放到了盘子上。同一天，它也捏碎了另一片。
+用 48 次人类演示训练出的 AI（ACT），大约 30 秒就把薯片放到了盘子上。同一天，它也捏碎了另一片。
 
 ### 2026-09-24 开始能跟随人手的动作
 
