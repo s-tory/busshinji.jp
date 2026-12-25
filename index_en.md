@@ -17,7 +17,7 @@ The code, the design and the failures are all public. It was [s-tory](https://gi
 
 ### 2026-12-25 [When the arm goes limp, its LED breathes](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 
-When the battery runs out, the arm returns to its rest pose and goes limp, and the LED slowly brightens and dims. It does so 24 times a minute, the breathing rate of a small child asleep.
+When the battery runs out, the hypothalamus returns the arm to its rest pose and lets it go limp, and the LED slowly brightens and dims. It does so 24 times a minute, the breathing rate of a small child asleep.
 
 ### 2026-12-24 [It moved on battery power alone](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 

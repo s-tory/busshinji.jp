@@ -17,7 +17,7 @@
 
 ### 2026-12-25 [放松之后，LED 会呼吸](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 
-电量耗尽时，机械臂回到待机姿态并放松，LED 缓缓地变亮、变暗。每分钟 24 次，和熟睡的幼儿呼吸的速度一样。
+电量耗尽时，下丘脑会让机械臂回到待机姿态并放松，LED 缓缓地变亮、变暗。每分钟 24 次，和熟睡的幼儿呼吸的速度一样。
 
 ### 2026-12-24 [只靠电池动起来了](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 

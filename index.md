@@ -17,7 +17,7 @@ AIロボの視神経＋大脳新皮質（≒VLA）「以外ぜんぶ」の神経
 
 ### 2026-12-25 [力が抜けると、LED が吐息をつく](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 
-電池が減りきると、アームは待機姿勢に戻って脱力し、LED がゆっくり明滅します。　1 分に 24 回、眠っている小さな子の呼吸の速さにしました。
+電池が減りきると、視床下部の働きでアームは待機姿勢に戻って脱力し、LED がゆっくり明滅します。　1 分に 24 回、眠っている小さな子の呼吸の速さにしました。
 
 ### 2026-12-24 [電池だけで動いた](https://github.com/s-tory/monogokoro/blob/main/rust/so101_impedance_ctrl/src/hypothalamus/README.md)
 
