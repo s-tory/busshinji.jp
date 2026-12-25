@@ -1,0 +1,18 @@
+# ものごころ (MONOGOKORO)
+
+> AIに身体を与えてみる　物に心が芽生えるまで / Try giving AI a body, until a mind sprouts in things.
+> An open-source fork of LeRobot that adds reflex, cerebellum and other animal-like layers below unmodified robot policies, on a 3D-printed SO-101 arm and one laptop.
+
+## Site
+
+The whole site is one page: what it is, and a dated list of recent events.
+
+- [index_en.md](https://busshinji.jp/index_en.md): English
+- [index.md](https://busshinji.jp/index.md): Japanese (original)
+- [index_cn.md](https://busshinji.jp/index_cn.md): Simplified Chinese
+
+## Code and documentation
+
+- [README](https://raw.githubusercontent.com/s-tory/monogokoro/main/README_EN.md): what it is and how to run it (English)
+- [README_DETAILS](https://raw.githubusercontent.com/s-tory/monogokoro/main/README_DETAILS_EN.md): design, measurements and withdrawn claims (English)
+- [AGENTS](https://raw.githubusercontent.com/s-tory/monogokoro/main/AGENTS_EN.md): development principles (English)

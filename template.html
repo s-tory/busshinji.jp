@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<link rel="alternate" type="text/markdown" href="{{markdown}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23e0301e'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#1a1a1a,#e8e8e8);--sub:light-dark(#595959,#a6a6a6);--led:light-dark(#e0301e,#ff5a47)}
+html{--font:"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP","Yu Gothic",sans-serif}
+html:lang(en){--font:system-ui,sans-serif}
+html:lang(zh){--font:"PingFang SC","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+nav{margin-bottom:1.6em;font-size:15px;color:var(--sub)}
+nav b{color:var(--ink)}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:42rem;padding:clamp(32px,8vw,80px) 20px;background:var(--bg);color:var(--ink);font:17px/1.8 var(--font);overflow-wrap:anywhere}
+h1{margin:0 0 .4em;font-size:clamp(34px,8vw,48px);line-height:1.2}
+h1::after{content:"";display:inline-block;width:.28em;height:.28em;margin-left:.3em;border-radius:50%;background:var(--led);animation:breath 2.5s infinite}
+h1+p+p{font-size:1.15em}
+h2{margin:2.6em 0 .8em;font-size:1.3em}
+h3{margin:1.8em 0 .1em;font-size:1.05em;line-height:1.5}
+h3+p{margin-top:0}
+time{display:block;color:var(--sub);font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
+img{display:block;width:100%;max-width:480px;height:auto;aspect-ratio:480/270;border-radius:6px}
+ul{padding-left:1.2em}
+a{color:inherit;text-underline-offset:.2em;text-decoration-color:var(--led)}
+a:hover,a:focus-visible{color:var(--led)}
+/* アームの LED と同じ吐息：1.0 秒で明るく、0.9 秒で暗く、0.6 秒休む */
+@keyframes breath{0%,76%,100%{opacity:.08}40%{opacity:1}}
+@media(prefers-reduced-motion:reduce){h1::after{animation:none}}
+</style>
+</head>
+<body>
+<nav>{{nav}}</nav>
+<main>
+{{body}}</main>
+</body>
+</html>
