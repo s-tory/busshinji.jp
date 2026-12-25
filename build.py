@@ -14,11 +14,11 @@ SITE = "https://busshinji.jp/"
 # 元の Markdown、置き場所、lang、切り替えに出す名前、検索結果に出る紹介文
 PAGES = [
     ("index.md", "", "ja", "日本語",
-     "AIに身体を与えてみる　物に心が芽生えるまで。　AIロボの視神経＋大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要十分なハードウェアを開発しています。"),
+     "AIに身体を与えてみる　物に心が芽生えるまで。　AIロボの大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要十分なハードウェアを開発しています。"),
     ("index_en.md", "en/", "en", "English",
-     "Try giving AI a body, until a mind sprouts in things. The nervous system of an AI robot: everything except the optic nerve and the neocortex, plus hardware that is just enough for it."),
+     "Try giving AI a body, until a mind sprouts in things. The nervous system of an AI robot: everything except the neocortex, plus hardware that is just enough for it."),
     ("index_cn.md", "cn/", "zh-Hans", "简体中文",
-     "试着赋予 AI 身体，直到物萌生出心。开发 AI 机器人的神经系统：视神经＋大脑新皮层（≒VLA）“以外的全部”，以及恰好够用的硬件。"),
+     "试着赋予 AI 身体，直到物萌生出心。开发 AI 机器人的神经系统：大脑新皮层（≒VLA）“以外的全部”，以及恰好够用的硬件。"),
 ]
 FILES = ["llms.txt", "sample_preview.webp"]
 
