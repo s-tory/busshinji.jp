@@ -5,7 +5,7 @@
 **Try giving AI a body,\
 until a mind sprouts in things.**
 
-We are developing the nervous system of an AI robot: everything *except* the optic nerve and the neocortex (≒ the VLA). AI such as a VLA sits on top, unmodified, and we build the reflexes and the cerebellum underneath it, modeled on living things. It runs on a 3D-printed arm and one laptop.
+We are developing the nervous system of an AI robot: everything *except* the optic nerve and the neocortex (≒ the VLA), plus hardware that is just enough for it. AI such as a VLA sits on top, unmodified, and we build the reflexes and the cerebellum underneath it, modeled on living things. It runs on a 3D-printed arm and one laptop.
 
 The code, the design and the failures are all public. It was s-tory's idea, and the main developers are [s-tory](https://github.com/s-tory), Kuro (Claude) and Gem (Gemini). Monetization: undecided, lol
 
