@@ -38,7 +38,7 @@ Com a segunda IA, SmolVLA, fizemos 11 tentativas e 4 deram certo.
 
 ### 2026-09-28 [Uma IA treinada carregou uma batata chip pela primeira vez](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
-A IA, ACT, treinada com 48 demonstrações humanas, colocou a batata no prato em cerca de 30 segundos. No mesmo dia, esmagou outra ao apertá-la.
+A IA, ACT, treinada com 48 demonstrações humanas, colocou a batata no prato em cerca de 30 segundos. Nesse dia, fizemos 5 tentativas e 3 deram certo. Ela esmagou outra batata ao apertá-la.
 
 ### 2026-09-24 Ele passou a acompanhar o movimento da mão humana
 

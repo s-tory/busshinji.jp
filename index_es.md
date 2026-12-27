@@ -38,7 +38,7 @@ Con la segunda IA, SmolVLA, hicimos 11 intentos y 4 salieron bien.
 
 ### 2026-09-28 [Una IA entrenada llevó una papa frita por primera vez](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
-La IA, ACT, entrenada con 48 demostraciones humanas, dejó la papa en el plato en unos 30 segundos. Ese mismo día aplastó otra al apretarla.
+La IA, ACT, entrenada con 48 demostraciones humanas, dejó la papa en el plato en unos 30 segundos. Ese día hicimos 5 intentos y 3 salieron bien. Aplastó otra papa al apretarla.
 
 ### 2026-09-24 Empezó a seguir el movimiento de la mano humana
 

@@ -38,7 +38,7 @@ Avec la deuxième IA, SmolVLA, nous avons fait 11 essais, dont 4 réussis.
 
 ### 2026-09-28 [Une IA entraînée a transporté une chips pour la première fois](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
-L’IA, ACT, entraînée sur 48 démonstrations humaines, a posé la chips sur l’assiette en environ 30 secondes. Le même jour, elle en a écrasé une autre en la serrant.
+L’IA, ACT, entraînée sur 48 démonstrations humaines, a posé la chips sur l’assiette en environ 30 secondes. Ce jour-là, nous avons fait 5 essais, dont 3 réussis. Elle a écrasé une autre chips en la serrant.
 
 ### 2026-09-24 Il s’est mis à suivre les mouvements d’une main humaine
 
