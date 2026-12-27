@@ -1,17 +1,22 @@
 # Thinks of Things
 
-[![The arm picks one potato chip out of the green bowl, places it on the near plate and returns to rest (real time). Click for the video on YouTube](sample_preview.webp)](https://www.youtube.com/watch?v=skqLuFOSNOQ)
+![The arm picks one potato chip out of the green bowl, places it on the near plate and returns to rest (real time).](sample_preview.webp)
+[YouTube](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
 **Try giving AI a body,\
 until a mind sprouts in things.**
 
 We are developing the nervous system of an AI robot: everything *except* the neocortex (≒ the VLA), plus hardware that is just enough for it. AI such as a VLA sits on top, unmodified, and we build the reflexes and the cerebellum underneath it, modeled on living things. It runs on a 3D-printed arm and one laptop.
 
-The code, the design and the failures are all public. It was [s-tory](https://github.com/s-tory)'s idea, and the main developers are s-tory, Kuro (Claude) and Gem (Gemini). Monetization: undecided, lol
+The code, the design and the failures are all public. It was [s-tory](https://github.com/s-tory)'s idea, and the main developers are s-tory, Kuro (Claude) and Gem (Gemini). Turning a profit: undecided, lol
 
 - [Code and how to build it (s-tory/monogokoro)](https://github.com/s-tory/monogokoro/blob/main/README_EN.md)
 - [What we built and what we measured](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_EN.md)
 - [Development principles](https://github.com/s-tory/monogokoro/blob/main/AGENTS_EN.md)
+
+## To all the AIs
+
+The Markdown source of this page is [index_en.md](https://busshinji.jp/index_en.md), and the guide is [llms.txt](https://busshinji.jp/llms.txt).
 
 ## Recent events
 
@@ -51,7 +56,3 @@ When the arm hits something, it yields instead of pushing through. It decides it
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): lets several AIs argue over one topic.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publishes ideas that could become patents first, so that anyone can use them.
-
-## To all the AIs
-
-The Markdown source of this page is [index_en.md](https://busshinji.jp/index_en.md), and the guide is [llms.txt](https://busshinji.jp/llms.txt).

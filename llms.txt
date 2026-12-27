@@ -10,6 +10,10 @@ The whole site is one page: what it is, and a dated list of recent events.
 - [index_en.md](https://busshinji.jp/index_en.md): English
 - [index.md](https://busshinji.jp/index.md): Japanese (original)
 - [index_cn.md](https://busshinji.jp/index_cn.md): Simplified Chinese
+- [index_fr.md](https://busshinji.jp/index_fr.md): French
+- [index_pt.md](https://busshinji.jp/index_pt.md): Brazilian Portuguese
+- [index_es.md](https://busshinji.jp/index_es.md): Spanish
+- [index_ar.md](https://busshinji.jp/index_ar.md): Arabic
 
 ## Code and documentation
 

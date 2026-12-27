@@ -19,6 +19,14 @@ PAGES = [
      "Try giving AI a body, until a mind sprouts in things. The nervous system of an AI robot: everything except the neocortex, plus hardware that is just enough for it."),
     ("index_cn.md", "cn/", "zh-Hans", "简体中文",
      "试着赋予 AI 身体，直到物萌生出心。开发 AI 机器人的神经系统：大脑新皮层（≒VLA）“以外的全部”，以及恰好够用的硬件。"),
+    ("index_fr.md", "fr/", "fr", "Français",
+     "Essayer de donner un corps à l’IA, jusqu’à ce qu’un esprit germe dans les choses. Le système nerveux d’un robot doté d’IA : tout sauf le néocortex, avec juste ce qu’il faut de matériel."),
+    ("index_pt.md", "pt/", "pt-BR", "Português",
+     "Experimentar dar um corpo à IA, até que uma mente brote nas coisas. O sistema nervoso de um robô com IA: tudo menos o neocórtex, com o hardware estritamente necessário."),
+    ("index_es.md", "es/", "es", "Español",
+     "Probar a darle un cuerpo a la IA, hasta que una mente brote en las cosas. El sistema nervioso de un robot con IA: todo menos el neocórtex, con el hardware justo y necesario."),
+    ("index_ar.md", "ar/", "ar", "العربية",
+     "نجرّب أن نمنح الذكاء الاصطناعي جسدًا، إلى أن ينبت في الأشياء قلب. الجهاز العصبي لروبوت يعمل بالذكاء الاصطناعي: كل شيء ما عدا القشرة المخية الحديثة."),
 ]
 FILES = ["llms.txt", "sample_preview.webp"]
 
@@ -40,6 +48,7 @@ for source, path, lang, _, description in PAGES:
     html = template
     for key, value in {
         "lang": lang,
+        "dir": "rtl" if lang == "ar" else "ltr",
         "title": re.match(r"# (.+)", text).group(1),
         "description": escape(description),
         "canonical": SITE + path,

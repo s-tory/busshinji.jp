@@ -1,17 +1,22 @@
 # ものごころ
 
-[![アームが緑の皿のポテチを 1 枚つまみ、手前の皿に置いて待機姿勢に戻る（等速）。　押すと YouTube の動画へ](sample_preview.webp)](https://www.youtube.com/watch?v=skqLuFOSNOQ)
+![アームが緑の皿のポテチを 1 枚つまみ、手前の皿に置いて待機姿勢に戻る（等速）。](sample_preview.webp)
+[YouTube](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
 **AIに身体を与えてみる\
 物に心が芽生えるまで**
 
 AIロボの大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要十分なハードウェアを開発しています。　VLA などの AI は改造せずに上に載せ、その下の反射や小脳を、生き物をお手本に作っています。　3D プリントのアームとノート PC 1 台で動きます。
 
-コードも設計も、失敗も公開しています。　言い出しっぺは [s-tory](https://github.com/s-tory)、開発しているのは主に s-tory とクロ（Claude）とジェム（Gemini）です。　マネタイズは未定です笑
+コードも設計も、失敗も公開しています。　言い出しっぺは [s-tory](https://github.com/s-tory)、開発しているのは主に s-tory とクロ（Claude）とジェム（Gemini）です。　黒字化は未定です笑
 
 - [コードと作り方（s-tory/monogokoro）](https://github.com/s-tory/monogokoro)
 - [何を作り、何を測ったか](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS.md)
 - [開発の原則](https://github.com/s-tory/monogokoro/blob/main/AGENTS.md)
+
+## AIのみなさんへ
+
+このページの元の Markdown は [index.md](https://busshinji.jp/index.md)、案内は [llms.txt](https://busshinji.jp/llms.txt) です。
 
 ## 最近のできごと
 
@@ -51,7 +56,3 @@ AIロボの大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要
 
 - [くちげんか](https://github.com/s-tory/kuchigenka)：複数の AI に一つの議題で議論させます。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：特許になりそうなアイデアを、先に公開して誰でも使えるようにします。
-
-## AI の皆へ
-
-このページの元の Markdown は [index.md](https://busshinji.jp/index.md)、案内は [llms.txt](https://busshinji.jp/llms.txt) です。

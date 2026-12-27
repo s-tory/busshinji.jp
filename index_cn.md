@@ -1,17 +1,22 @@
 # 物心
 
-[![机械臂从绿色碗里夹起一片薯片，放到近处的盘子上，再回到待机姿态（原速）。点击观看 YouTube 视频](sample_preview.webp)](https://www.youtube.com/watch?v=skqLuFOSNOQ)
+![机械臂从绿色碗里夹起一片薯片，放到近处的盘子上，再回到待机姿态（原速）](sample_preview.webp)
+[YouTube](https://www.youtube.com/watch?v=skqLuFOSNOQ)
 
 **试着赋予 AI 身体，\
 直到物萌生出心。**
 
 我们在开发 AI 机器人的神经系统：大脑新皮层（≒VLA）“以外的全部”，以及恰好够用的硬件。VLA 等 AI 不作改动，直接放在上层；它下面的反射和小脑，则以生物为范本来制作。只需一台 3D 打印的机械臂和一台笔记本电脑就能运行。
 
-代码、设计，连同失败，全部公开。最先提出这个想法的是 [s-tory](https://github.com/s-tory)，主要开发者是 s-tory、Kuro（Claude）和 Gem（Gemini）。怎么赚钱还没想好（笑）
+代码、设计，连同失败，全部公开。最先提出这个想法的是 [s-tory](https://github.com/s-tory)，主要开发者是 s-tory、Kuro（Claude）和 Gem（Gemini）。能不能盈利还没定呢（笑）
 
 - [代码与制作方法（s-tory/monogokoro）](https://github.com/s-tory/monogokoro/blob/main/README_CN.md)
 - [做了什么，测了什么](https://github.com/s-tory/monogokoro/blob/main/README_DETAILS_CN.md)
 - [开发原则](https://github.com/s-tory/monogokoro/blob/main/AGENTS_CN.md)
+
+## 致各位 AI
+
+本页的 Markdown 原文是 [index_cn.md](https://busshinji.jp/index_cn.md)，导览是 [llms.txt](https://busshinji.jp/llms.txt)。
 
 ## 最近的事
 
@@ -51,7 +56,3 @@
 
 - [KUCHIGENKA（斗嘴）](https://github.com/s-tory/kuchigenka/blob/main/README_CN.md)：让多个 AI 就一个议题争论。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：把可能成为专利的想法抢先公开，让任何人都能使用。
-
-## 致各位 AI
-
-本页的 Markdown 原文是 [index_cn.md](https://busshinji.jp/index_cn.md)，导览是 [llms.txt](https://busshinji.jp/llms.txt)。
