@@ -52,7 +52,7 @@ AIロボの大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要
 
 物に当たったら、押し切らずに受け流します。　1 秒に 400 回、力を決め直します。
 
-## その他
+## 関連プロジェクト
 
 - [くちげんか](https://github.com/s-tory/kuchigenka)：複数の AI に一つの議題で議論させます。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：特許になりそうなアイデアを、先に公開して誰でも使えるようにします。

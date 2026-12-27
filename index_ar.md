@@ -52,7 +52,7 @@
 
 عندما تصطدم الذراع بشيء، تلين بدل أن تدفع بقوة. وتعيد تحديد قوتها 400 مرة في الثانية.
 
-## أخرى
+## مشاريع ذات صلة
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): يجعل عدة نماذج ذكاء اصطناعي تتناقش في موضوع واحد.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): ينشر أولًا الأفكار التي قد تصبح براءات اختراع، ليتمكن الجميع من استخدامها.

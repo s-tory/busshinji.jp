@@ -52,7 +52,7 @@ It learns from its own error while moving, and cancels loads such as the weight 
 
 When the arm hits something, it yields instead of pushing through. It decides its force anew 400 times a second.
 
-## Others
+## Related projects
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): lets several AIs argue over one topic.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publishes ideas that could become patents first, so that anyone can use them.

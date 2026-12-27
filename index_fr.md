@@ -52,7 +52,7 @@ Il apprend de ses propres erreurs tout en bougeant, et compense à l’avance le
 
 Quand le bras heurte quelque chose, il cède au lieu de forcer. Il redécide sa force 400 fois par seconde.
 
-## Autres
+## Projets liés
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): fait débattre plusieurs IA sur un même sujet.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publie en premier des idées qui pourraient devenir des brevets, pour que tout le monde puisse les utiliser.

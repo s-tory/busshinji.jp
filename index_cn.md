@@ -52,7 +52,7 @@
 
 碰到东西时不硬推，而是卸力。每秒重新决定 400 次出力。
 
-## 其他
+## 相关项目
 
 - [KUCHIGENKA（斗嘴）](https://github.com/s-tory/kuchigenka/blob/main/README_CN.md)：让多个 AI 就一个议题争论。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：把可能成为专利的想法抢先公开，让任何人都能使用。

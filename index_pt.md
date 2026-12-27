@@ -52,7 +52,7 @@ Ele aprende com o próprio erro enquanto se move e compensa de antemão cargas c
 
 Quando o braço bate em algo, ele cede em vez de forçar. Redefine sua força 400 vezes por segundo.
 
-## Outros
+## Projetos relacionados
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): põe várias IAs para debater um mesmo tema.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publica primeiro ideias que poderiam virar patentes, para que qualquer pessoa possa usá-las.

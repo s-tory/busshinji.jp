@@ -52,7 +52,7 @@ Aprende de su propio error mientras se mueve y compensa de antemano cargas como 
 
 Cuando el brazo choca con algo, cede en lugar de empujar. Vuelve a decidir su fuerza 400 veces por segundo.
 
-## Otros
+## Proyectos relacionados
 
 - [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): hace que varias IA debatan sobre un mismo tema.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publica primero ideas que podrían convertirse en patentes, para que cualquiera pueda usarlas.
