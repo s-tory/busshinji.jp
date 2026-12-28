@@ -7,13 +7,18 @@
 
 The whole site is one page: what it is, and a dated list of recent events.
 
-- [index_en.md](https://busshinji.jp/index_en.md): English
 - [index.md](https://busshinji.jp/index.md): Japanese (original)
+- [index_en.md](https://busshinji.jp/index_en.md): English
 - [index_cn.md](https://busshinji.jp/index_cn.md): Simplified Chinese
-- [index_fr.md](https://busshinji.jp/index_fr.md): French
-- [index_pt.md](https://busshinji.jp/index_pt.md): Brazilian Portuguese
+- [index_hi.md](https://busshinji.jp/index_hi.md): Hindi
 - [index_es.md](https://busshinji.jp/index_es.md): Spanish
 - [index_ar.md](https://busshinji.jp/index_ar.md): Arabic
+- [index_fr.md](https://busshinji.jp/index_fr.md): French
+- [index_bn.md](https://busshinji.jp/index_bn.md): Bengali
+- [index_pt.md](https://busshinji.jp/index_pt.md): Brazilian Portuguese
+- [index_id.md](https://busshinji.jp/index_id.md): Indonesian
+- [index_ru.md](https://busshinji.jp/index_ru.md): Russian
+- [index_fa.md](https://busshinji.jp/index_fa.md): Persian
 
 ## Code and documentation
 
