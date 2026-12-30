@@ -54,5 +54,5 @@
 
 ## پروژه‌های مرتبط
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): چند هوش مصنوعی را به بحث بر سر یک موضوع می‌کشاند.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): چند هوش مصنوعی (پیشرو) را در میزگردی دربارهٔ موضوعی که به آن‌ها داده می‌شود گرد هم می‌آورد.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): ایده‌هایی را که ممکن است پتنت شوند، زودتر منتشر می‌کند تا همه بتوانند از آن‌ها استفاده کنند.

@@ -54,5 +54,5 @@
 
 ## संबंधित प्रोजेक्ट
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): कई AI से एक ही विषय पर बहस करवाता है।
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): कई (फ्रंटियर) AI से दिए गए विषय पर गोलमेज़ चर्चा करवाता है।
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): जिन विचारों पर पेटेंट हो सकता है, उन्हें पहले ही प्रकाशित कर देता है, ताकि कोई भी उनका उपयोग कर सके।

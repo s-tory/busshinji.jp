@@ -54,5 +54,5 @@ AIロボの大脳新皮質（≒VLA）「以外ぜんぶ」の神経系＋必要
 
 ## 関連プロジェクト
 
-- [くちげんか](https://github.com/s-tory/kuchigenka)：複数の AI に一つの議題で議論させます。
+- [くちげんか](https://github.com/s-tory/kuchigenka)：複数の（フロンティア） AI に与えたテーマで座談会させます。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：特許になりそうなアイデアを、先に公開して誰でも使えるようにします。

@@ -54,5 +54,5 @@ Cuando el brazo choca con algo, cede en lugar de empujar. Vuelve a decidir su fu
 
 ## Proyectos relacionados
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): hace que varias IA debatan sobre un mismo tema.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): reúne a varias IA (de frontera) en una mesa redonda sobre el tema que se les dé.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publica primero ideas que podrían convertirse en patentes, para que cualquiera pueda usarlas.

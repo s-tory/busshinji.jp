@@ -54,5 +54,5 @@ Saat membentur sesuatu, lengan tidak terus mendorong, melainkan mengalah. Ia men
 
 ## Proyek terkait
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): membuat beberapa AI berdebat tentang satu topik.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): mengajak beberapa AI (frontier) berdiskusi meja bundar tentang tema yang diberikan.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): lebih dulu memublikasikan ide yang mungkin bisa dipatenkan, agar siapa pun dapat memakainya.

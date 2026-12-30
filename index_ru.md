@@ -54,5 +54,5 @@
 
 ## Связанные проекты
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): заставляет несколько ИИ спорить на одну тему.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): собирает несколько (передовых) ИИ за круглым столом на заданную тему.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): первым публикует идеи, которые могли бы стать патентами, чтобы ими мог пользоваться каждый.

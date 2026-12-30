@@ -54,5 +54,5 @@ Quand le bras heurte quelque chose, il cède au lieu de forcer. Il redécide sa 
 
 ## Projets liés
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): fait débattre plusieurs IA sur un même sujet.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): réunit plusieurs IA (de pointe) en table ronde sur un thème donné.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publie en premier des idées qui pourraient devenir des brevets, pour que tout le monde puisse les utiliser.

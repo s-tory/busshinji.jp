@@ -54,5 +54,5 @@ Quando o braço bate em algo, ele cede em vez de forçar. Redefine sua força 40
 
 ## Projetos relacionados
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): põe várias IAs para debater um mesmo tema.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): reúne várias IAs (de fronteira) em uma mesa-redonda sobre o tema dado.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publica primeiro ideias que poderiam virar patentes, para que qualquer pessoa possa usá-las.

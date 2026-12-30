@@ -54,5 +54,5 @@ When the arm hits something, it yields instead of pushing through. It decides it
 
 ## Related projects
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): lets several AIs argue over one topic.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): has several (frontier) AIs hold a round-table discussion on a theme you give them.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): publishes ideas that could become patents first, so that anyone can use them.

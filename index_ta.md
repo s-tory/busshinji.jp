@@ -54,5 +54,5 @@ AI ரோபோவின் நரம்பு மண்டலத்தை உ�
 
 ## தொடர்புடைய திட்டங்கள்
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): பல AI-களை ஒரே தலைப்பில் விவாதிக்க வைக்கிறது.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): பல (முன்னணி) AI-களைக் கொடுத்த தலைப்பில் வட்டமேசைக் கலந்துரையாடல் நடத்த வைக்கிறது.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): காப்புரிமை பெறக்கூடிய யோசனைகளை முன்கூட்டியே வெளியிட்டு, யார் வேண்டுமானாலும் பயன்படுத்தும்படி செய்கிறது.

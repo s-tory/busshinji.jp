@@ -54,5 +54,5 @@
 
 ## مشاريع ذات صلة
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): يجعل عدة نماذج ذكاء اصطناعي تتناقش في موضوع واحد.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): يجمع عدة نماذج ذكاء اصطناعي (رائدة) في جلسة نقاش حول موضوع يُعطى لها.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): ينشر أولًا الأفكار التي قد تصبح براءات اختراع، ليتمكن الجميع من استخدامها.

@@ -54,5 +54,5 @@ AI 로봇의 대뇌 신피질(≒VLA)을 *제외한 전부*, 즉 신경계와 �
 
 ## 관련 프로젝트
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): 여러 AI에게 하나의 주제로 토론하게 합니다.
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): 여러 (프런티어) AI에게 주어진 주제로 좌담회를 하게 합니다.
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): 특허가 될 만한 아이디어를 먼저 공개해 누구나 쓸 수 있게 합니다.

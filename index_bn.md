@@ -54,5 +54,5 @@
 
 ## সম্পর্কিত প্রকল্প
 
-- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): একাধিক AI-কে একটি বিষয় নিয়ে বিতর্ক করায়।
+- [KUCHIGENKA](https://github.com/s-tory/kuchigenka/blob/main/README_EN.md): একাধিক (ফ্রন্টিয়ার) AI-কে দিয়ে দেওয়া বিষয়ে গোলটেবিল আলোচনা করায়।
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas): যেসব ভাবনা পেটেন্ট হতে পারে, সেগুলো আগেই প্রকাশ করে দেয়, যাতে যে কেউ ব্যবহার করতে পারে।

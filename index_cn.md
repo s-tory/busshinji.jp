@@ -54,5 +54,5 @@
 
 ## 相关项目
 
-- [KUCHIGENKA（斗嘴）](https://github.com/s-tory/kuchigenka/blob/main/README_CN.md)：让多个 AI 就一个议题争论。
+- [KUCHIGENKA（斗嘴）](https://github.com/s-tory/kuchigenka/blob/main/README_CN.md)：让多个（前沿）AI 围绕给定的主题开座谈会。
 - [Patent Free Ideas](https://github.com/s-tory/patent-free-ideas)：把可能成为专利的想法抢先公开，让任何人都能使用。
